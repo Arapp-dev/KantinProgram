@@ -1,0 +1,194 @@
+
+{
+    "nama_pembeli": "das",
+    "kelas": "ads",
+    "jurusan": "as",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 4,
+    "kembalian": 4
+},
+{
+    "nama_pembeli": "sa",
+    "kelas": "sa",
+    "jurusan": "sa",
+    "pemesanan": {
+        "makanan": "asdsad",
+        "minuman": "asdasd"
+    },
+    "total_bayar": 115152,
+    "uang_dibayar": 188000,
+    "kembalian": 72848
+},
+{
+    "nama_pembeli": "asd",
+    "kelas": "asd",
+    "jurusan": "das",
+    "Metode": "Hutang",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "df",
+    "kelas": "fd",
+    "jurusan": "df",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "s",
+    "kelas": "sa",
+    "jurusan": "sa",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "sa",
+    "kelas": "sa",
+    "jurusan": "as",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Nasi goreng",
+        "minuman": "-"
+    },
+    "total_bayar": 24000,
+    "uang_dibayar": 25000,
+    "kembalian": 1000
+},
+{
+    "nama_pembeli": "sa",
+    "kelas": "sa",
+    "jurusan": "as",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "ds",
+    "kelas": "ds",
+    "jurusan": "ds",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "sa",
+    "kelas": "sa",
+    "jurusan": "as",
+    "Metode": "Hutang",
+    "pemesanan": {
+        "makanan": "sa",
+        "minuman": "23"
+    },
+    "total_bayar": 782,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "ds",
+    "kelas": "ds",
+    "jurusan": "sd",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "SD",
+    "kelas": "DS",
+    "jurusan": "SD",
+    "Metode": "Hutang",
+    "pemesanan": {
+        "makanan": "Soto x3 (Rp13.000 /pcs)",
+        "minuman": "Amer x2 (Rp1.000 /pcs)"
+    },
+    "total_bayar": 41000,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "radit",
+    "kelas": "a",
+    "jurusan": "a",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Nasi Goreng x1 (Rp12.000 /pcs)",
+        "minuman": "-"
+    },
+    "total_bayar": 12000,
+    "uang_dibayar": 20000,
+    "kembalian": 8000
+},
+{
+    "nama_pembeli": "ds",
+    "kelas": "ds",
+    "jurusan": "ds",
+    "Metode": "Hutang",
+    "pemesanan": {
+        "makanan": "Soto x2 (Rp13.000 /pcs)",
+        "minuman": "Es Teh x1 (Rp3.000 /pcs)"
+    },
+    "total_bayar": 29000,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "sa",
+    "kelas": "as",
+    "jurusan": "as",
+    "Metode": "Hutang",
+    "pemesanan": {
+        "makanan": "Soto x3 (Rp13.000 /pcs)",
+        "minuman": "Es Teh x2 (Rp3.000 /pcs)"
+    },
+    "total_bayar": 45000,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "nama_pembeli": "ds",
+    "kelas": "ds",
+    "jurusan": "ds",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Soto x3 (Rp13.000 /pcs)",
+        "minuman": "Es Teh x3 (Rp3.000 /pcs)"
+    },
+    "total_bayar": 48000,
+    "uang_dibayar": 49000,
+    "kembalian": 1000
+},
