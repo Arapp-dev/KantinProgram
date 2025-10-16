@@ -1,4 +1,5 @@
 import json
+from datetime import datetime, timedelta
 lanjut = 'y'
 while lanjut == 'y':
         
@@ -95,6 +96,7 @@ while lanjut == 'y':
     nama_minuman = '-'
     bayar_makan = 0
     bayar_minum = 0
+    sekarang = datetime.now()
 
     # ------------------------ PESAN MAKANAN ------------------------
     while True:
@@ -251,6 +253,8 @@ while lanjut == 'y':
     metode = '-'
     uang_dibayar = 0
     kembalian = 0
+    kartu_pelajar = '-'
+    batas_bayar = (datetime.now() + timedelta(days=7)).strftime("%Y-%m-%d")
 
     if totbaya > 0:
         # Metode pembayaran
@@ -266,7 +270,8 @@ while lanjut == 'y':
                 break
             elif metode_pembayaran == "2":
                 metode = "Hutang"
-                print(Warna.KUNING,"\nSilakan lunasi sebelum 7 hari.\n",Warna.DEFAULT)
+                kartu_pelajar = input(f"\n{Warna.KUNING}Silakan masukkan nomor kartu pelajar anda: \n {Warna.DEFAULT}")
+                print(f"\n{Warna.KUNING}Silakan lunasi sebelum {batas_bayar}.\n{Warna.DEFAULT}")
                 print(Warna.KUNING,"\nAtau kelasmu diparani.\n",Warna.DEFAULT)
                 while True:
                     try:
@@ -278,6 +283,8 @@ while lanjut == 'y':
                     except ValueError:
                         print(Warna.MERAH, "masukan sesuai perintah", Warna.DEFAULT)
                 if setuju == 'n':
+                    kartu_pelajar = '-'
+
                     continue
                 break
             else:
@@ -298,12 +305,15 @@ while lanjut == 'y':
             kembalian, uang_dibayar = uangKembali(uang, totbaya)
 
     # ------------------------ STRUK ------------------------
-
-    data_pembelian = {
+    if metode == 'Hutang':
+        data_pembelian = {
+        "waktu": sekarang.strftime("%Y-%m-%d %H:%M:%S"),
         "nama_pembeli": nama,
         "kelas": kelas,
         "jurusan": jurusan,
+        "kartu_pelajar": kartu_pelajar,
         "Metode": metode,
+        "batas_waktu":  batas_bayar,
         "pemesanan": {
             "makanan": nama_makanan,
             "minuman": nama_minuman
@@ -311,16 +321,37 @@ while lanjut == 'y':
         "total_bayar": totbaya,
         "uang_dibayar": uang_dibayar,
         "kembalian": kembalian
-    }
+        }
+    else:
+        data_pembelian = {
+            "waktu": sekarang.strftime("%Y-%m-%d %H:%M:%S"),
+            "nama_pembeli": nama,
+            "kelas": kelas,
+            "jurusan": jurusan,
+            "kartu_pelajar": kartu_pelajar,
+            "Metode": metode,
+            "pemesanan": {
+                "makanan": nama_makanan,
+                "minuman": nama_minuman
+            },
+            "total_bayar": totbaya,
+            "uang_dibayar": uang_dibayar,
+            "kembalian": kembalian
+        }
 
     def cetak_struk(data):
         print(Warna.KUNING, "\n" + "="*30)
         print(f"         STRUK PEMBELIAN        ")
         print("="*30)
-        print(f"Nama    : {data['nama_pembeli']}")
-        print(f"Kelas   : {data['kelas']}")
-        print(f"Jurusan : {data['jurusan']}")
-        print(f"Metode  : {data['Metode']}")
+        print(f"Waktu       : {data['waktu']}")
+        print("="*30)
+        print(f"Nama        : {data['nama_pembeli']}")
+        print(f"Kelas       : {data['kelas']}")
+        print(f"Jurusan     : {data['jurusan']}")
+        print(f"No_kartu    : {data['kartu_pelajar']}")
+        print(f"Metode      : {data['Metode']}")
+        if metode == 'Hutang':
+            print(f"Batas waktu :  {data['batas_waktu']}")
         print("-"*30)
         print("Pesanan:")
         print(f"  Makanan : {data['pemesanan']['makanan'] if data['pemesanan']['makanan'] != '-' else 'Tidak ada'}")
