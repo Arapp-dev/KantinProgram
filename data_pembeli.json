@@ -1,571 +1,414 @@
-
 {
-    "nama_pembeli": "das",
-    "kelas": "ads",
-    "jurusan": "as",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 4,
-    "kembalian": 4
-},
-{
-    "nama_pembeli": "sa",
-    "kelas": "sa",
-    "jurusan": "sa",
-    "pemesanan": {
-        "makanan": "asdsad",
-        "minuman": "asdasd"
-    },
-    "total_bayar": 115152,
-    "uang_dibayar": 188000,
-    "kembalian": 72848
-},
-{
-    "nama_pembeli": "asd",
-    "kelas": "asd",
-    "jurusan": "das",
-    "Metode": "Hutang",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "df",
-    "kelas": "fd",
-    "jurusan": "df",
-    "Metode": "-",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
+    "waktu": "2025-10-16 10:49:32",
     "nama_pembeli": "s",
-    "kelas": "sa",
-    "jurusan": "sa",
-    "Metode": "-",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "sa",
-    "kelas": "sa",
-    "jurusan": "as",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
     "Metode": "Cash",
     "pemesanan": {
-        "makanan": "Nasi goreng",
-        "minuman": "-"
+        "makanan": "R x3 (Rp3 /pcs)",
+        "minuman": "3 x4 (Rp4 /pcs)"
     },
-    "total_bayar": 24000,
-    "uang_dibayar": 25000,
-    "kembalian": 1000
+    "total_bayar": 25,
+    "uang_dibayar": 44,
+    "kembalian": 19
 },
 {
-    "nama_pembeli": "sa",
+    "waktu": "2025-10-16 10:50:22",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 10:51:28",
+    "nama_pembeli": "as",
     "kelas": "sa",
-    "jurusan": "as",
-    "Metode": "-",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "ds",
-    "kelas": "ds",
-    "jurusan": "ds",
-    "Metode": "-",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "sa",
-    "kelas": "sa",
-    "jurusan": "as",
+    "jurusan": "sa",
+    "kartu_pelajar": "132",
     "Metode": "Hutang",
-    "pemesanan": {
-        "makanan": "sa",
-        "minuman": "23"
-    },
-    "total_bayar": 782,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "ds",
-    "kelas": "ds",
-    "jurusan": "sd",
-    "Metode": "-",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "SD",
-    "kelas": "DS",
-    "jurusan": "SD",
-    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
     "pemesanan": {
         "makanan": "Soto x3 (Rp13.000 /pcs)",
-        "minuman": "Amer x2 (Rp1.000 /pcs)"
+        "minuman": "E x2 (Rp2 /pcs)"
+    },
+    "total_bayar": 39004,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 10:52:12",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 10:52:18",
+    "nama_pembeli": "r",
+    "kelas": "r",
+    "jurusan": "r",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "E x3 (Rp3 /pcs)",
+        "minuman": "-"
+    },
+    "total_bayar": 9,
+    "uang_dibayar": 23,
+    "kembalian": 14
+    },
+{
+    "waktu": "2025-10-16 11:01:35",
+    "nama_pembeli": "g",
+    "kelas": "g",
+    "jurusan": "g",
+    "kartu_pelajar": "4354",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "454 x4 (Rp4 /pcs)",
+        "minuman": "454 x4 (Rp5 /pcs)"
+    },
+    "total_bayar": 36,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 11:10:31",
+    "nama_pembeli": "e",
+    "kelas": "d",
+    "jurusan": "d",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Da x2 (Rp2 /pcs)",
+        "minuman": "W x2 (Rp2 /pcs)"
+    },
+    "total_bayar": 8,
+    "uang_dibayar": 22,
+    "kembalian": 14
+},
+{
+    "waktu": "2025-10-16 11:13:20",
+    "nama_pembeli": "p",
+    "kelas": "p;",
+    "jurusan": "p",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "U x9 (Rp88 /pcs)",
+        "minuman": "Ii x9 (Rp9 /pcs)"
+    },
+    "total_bayar": 873,
+    "uang_dibayar": 6667,
+    "kembalian": 5794
+},
+{
+    "waktu": "2025-10-16 11:32:23",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "R x3 (Rp3 /pcs)",
+        "minuman": "3 x3 (Rp3 /pcs)"
+    },
+    "total_bayar": 18,
+    "uang_dibayar": 2121,
+    "kembalian": 2103
+},
+{
+    "waktu": "2025-10-16 11:33:41",
+    "nama_pembeli": "arafi",
+    "kelas": "as",
+    "jurusan": "a",
+    "kartu_pelajar": "323",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "Ko x3 (Rp3 /pcs)",
+        "minuman": "Kopi x1 (Rp5.000 /pcs)"
+    },
+    "total_bayar": 5009,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 11:34:07",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Dfds x3 (Rp33 /pcs)",
+        "minuman": "Kopi x3 (Rp5.000 /pcs)"
+    },
+    "total_bayar": 15099,
+    "uang_dibayar": 1212121,
+    "kembalian": 1197022
+},
+{
+    "waktu": "2025-10-16 11:38:18",
+    "nama_pembeli": "ads",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Sd x34 (Rp23 /pcs)",
+        "minuman": "4 x4 (Rp4 /pcs)"
+    },
+    "total_bayar": 798,
+    "uang_dibayar": 999,
+    "kembalian": 201
+},
+{
+    "waktu": "2025-10-16 12:31:12",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "3434343",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "Soto x2 (Rp13.000 /pcs)",
+        "minuman": "Kopi x2 (Rp5.000 /pcs)"
+    },
+    "total_bayar": 36000,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:35:49",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Adad x2 (Rp332 /pcs)",
+        "minuman": "Kopi x2 (Rp5.000 /pcs)"
+    },
+    "total_bayar": 10664,
+    "uang_dibayar": 21212,
+    "kembalian": 10548
+},
+{
+    "waktu": "2025-10-16 12:36:41",
+    "nama_pembeli": "d",
+    "kelas": "d",
+    "jurusan": "d",
+    "kartu_pelajar": "33434",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "3 x3 (Rp3 /pcs)",
+        "minuman": "3 x3 (Rp3 /pcs)"
+    },
+    "total_bayar": 18,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:37:32",
+    "nama_pembeli": "f",
+    "kelas": "f",
+    "jurusan": "f",
+    "kartu_pelajar": "3232",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "4 x4 (Rp4 /pcs)",
+        "minuman": "4 x4 (Rp44 /pcs)"
+    },
+    "total_bayar": 192,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:40:34",
+    "nama_pembeli": "d",
+    "kelas": "d",
+    "jurusan": "d",
+    "kartu_pelajar": "1323",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "Dad x4 (Rp4 /pcs)",
+        "minuman": "4 x4 (Rp4 /pcs)"
+    },
+    "total_bayar": 32,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:52:30",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "2323",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "Soto x3 (Rp13.000 /pcs)",
+        "minuman": "3 x3 (Rp3 /pcs)"
+    },
+    "total_bayar": 39009,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:53:19",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "S x3 (Rp3 /pcs)",
+        "minuman": "3 x3 (Rp3 /pcs)"
+    },
+    "total_bayar": 18,
+    "uang_dibayar": 33,
+    "kembalian": 15
+},
+{
+    "waktu": "2025-10-16 12:53:58",
+    "nama_pembeli": "a",
+    "kelas": "a",
+    "jurusan": "a",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Soto x2 (Rp13.000 /pcs)",
+        "minuman": "Kopi x2 (Rp5.000 /pcs)"
+    },
+    "total_bayar": 36000,
+    "uang_dibayar": 2323232,
+    "kembalian": 2287232
+},
+{
+    "waktu": "2025-10-16 12:54:40",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Nasi Goreng x2 (Rp12.000 /pcs)",
+        "minuman": "Es Teh x2 (Rp3.000 /pcs)"
+    },
+    "total_bayar": 30000,
+    "uang_dibayar": 2124646,
+    "kembalian": 2094646
+},
+{
+    "waktu": "2025-10-16 12:58:48",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:59:14",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "-",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:59:22",
+    "nama_pembeli": "n",
+    "kelas": "n",
+    "jurusan": "n",
+    "kartu_pelajar": "-",
+    "Metode": "-",
+    "pemesanan": {
+        "makanan": "-",
+        "minuman": "-"
+    },
+    "total_bayar": 0,
+    "uang_dibayar": 0,
+    "kembalian": 0
+},
+{
+    "waktu": "2025-10-16 12:59:53",
+    "nama_pembeli": "asas",
+    "kelas": "asas",
+    "jurusan": "sa",
+    "kartu_pelajar": "-",
+    "Metode": "Cash",
+    "pemesanan": {
+        "makanan": "Soto x2 (Rp13.000 /pcs)",
+        "minuman": "-"
+    },
+    "total_bayar": 26000,
+    "uang_dibayar": 122121,
+    "kembalian": 96121
+},
+{
+    "waktu": "2025-10-16 13:00:30",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
+    "kartu_pelajar": "3232",
+    "Metode": "Hutang",
+    "batas_waktu": "2025-10-23",
+    "pemesanan": {
+        "makanan": "Soto x2 (Rp13.000 /pcs)",
+        "minuman": "Kopi x3 (Rp5.000 /pcs)"
     },
     "total_bayar": 41000,
     "uang_dibayar": 0,
     "kembalian": 0
 },
 {
-    "nama_pembeli": "radit",
-    "kelas": "a",
-    "jurusan": "a",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "Nasi Goreng x1 (Rp12.000 /pcs)",
-        "minuman": "-"
-    },
-    "total_bayar": 12000,
-    "uang_dibayar": 20000,
-    "kembalian": 8000
-},
-{
-    "nama_pembeli": "ds",
-    "kelas": "ds",
-    "jurusan": "ds",
-    "Metode": "Hutang",
-    "pemesanan": {
-        "makanan": "Soto x2 (Rp13.000 /pcs)",
-        "minuman": "Es Teh x1 (Rp3.000 /pcs)"
-    },
-    "total_bayar": 29000,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "sa",
-    "kelas": "as",
-    "jurusan": "as",
-    "Metode": "Hutang",
-    "pemesanan": {
-        "makanan": "Soto x3 (Rp13.000 /pcs)",
-        "minuman": "Es Teh x2 (Rp3.000 /pcs)"
-    },
-    "total_bayar": 45000,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "ds",
-    "kelas": "ds",
-    "jurusan": "ds",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "Soto x3 (Rp13.000 /pcs)",
-        "minuman": "Es Teh x3 (Rp3.000 /pcs)"
-    },
-    "total_bayar": 48000,
-    "uang_dibayar": 49000,
-    "kembalian": 1000
-},
-{
-    "nama_pembeli": "ds",
-    "kelas": "ds",
-    "jurusan": "ds",
-    "Metode": "Hutang",
-    "pemesanan": {
-        "makanan": "Nasi Goreng x21 (Rp12.000 /pcs)",
-        "minuman": "Es Teh x2 (Rp3.000 /pcs)"
-    },
-    "total_bayar": 258000,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "nama_pembeli": "as",
-    "kelas": "as",
-    "jurusan": "as",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "Rarar x12 (Rp23.232 /pcs)",
-        "minuman": "312321 x1221 (Rp12.312 /pcs)"
-    },
-    "total_bayar": 15311736,
-    "uang_dibayar": 16000016,
-    "kembalian": 688280
-},
-{
-    "waktu": "2025-10-16 07:33:56",
-    "nama_pembeli": "d",
-    "kelas": "d",
-    "jurusan": "d",
+    "waktu": "2025-10-16 13:01:04",
+    "nama_pembeli": "s",
+    "kelas": "s",
+    "jurusan": "s",
     "kartu_pelajar": "-",
     "Metode": "Cash",
     "pemesanan": {
-        "makanan": "4 x4 (Rp4 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
+        "makanan": "A x3 (Rp3 /pcs)",
+        "minuman": "3 x4 (Rp4 /pcs)"
     },
     "total_bayar": 25,
-    "uang_dibayar": 212,
-    "kembalian": 187
-},
-{
-    "waktu": "2025-10-16 07:39:23",
-    "nama_pembeli": "a",
-    "kelas": "a",
-    "jurusan": "a",
-    "kartu_pelajar": "2343",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "4 x4 (Rp4 /pcs)"
-    },
-    "total_bayar": 25,
-    "uang_dibayar": 33,
-    "kembalian": 8
-},
-{
-    "waktu": "2025-10-16 07:39:55",
-    "nama_pembeli": "w",
-    "kelas": "w",
-    "jurusan": "w",
-    "kartu_pelajar": "2323",
-    "Metode": "Hutang",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "2 x2 (Rp2 /pcs)"
-    },
-    "total_bayar": 13,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:40:15",
-    "nama_pembeli": "ssd",
-    "kelas": "sd",
-    "jurusan": "s",
-    "kartu_pelajar": "2323",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "3434 x3 (Rp33 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 108,
-    "uang_dibayar": 1212,
-    "kembalian": 1104
-},
-{
-    "waktu": "2025-10-16 07:40:35",
-    "nama_pembeli": "3",
-    "kelas": "3",
-    "jurusan": "3",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "2 x2 (Rp2 /pcs)",
-        "minuman": "2 x2 (Rp22 /pcs)"
-    },
-    "total_bayar": 48,
-    "uang_dibayar": 444,
-    "kembalian": 396
-},
-{
-    "waktu": "2025-10-16 07:41:42",
-    "nama_pembeli": "d",
-    "kelas": "d",
-    "jurusan": "d",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 18,
     "uang_dibayar": 121,
-    "kembalian": 103
-},
-{
-    "waktu": "2025-10-16 07:42:04",
-    "nama_pembeli": "2",
-    "kelas": "2",
-    "jurusan": "2",
-    "kartu_pelajar": "1212",
-    "Metode": "Hutang",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "4 x4 (Rp4 /pcs)"
-    },
-    "total_bayar": 25,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:42:26",
-    "nama_pembeli": "2",
-    "kelas": "2",
-    "jurusan": "2",
-    "kartu_pelajar": "-",
-    "Metode": "-",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:42:41",
-    "nama_pembeli": "3",
-    "kelas": "3",
-    "jurusan": "3",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "2323232 x2 (Rp2 /pcs)",
-        "minuman": "-"
-    },
-    "total_bayar": 4,
-    "uang_dibayar": 2323,
-    "kembalian": 2319
-},
-{
-    "waktu": "2025-10-16 07:43:09",
-    "nama_pembeli": "s",
-    "kelas": "s",
-    "jurusan": "s",
-    "kartu_pelajar": "-",
-    "Metode": "-",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "-"
-    },
-    "total_bayar": 0,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:43:17",
-    "nama_pembeli": "2",
-    "kelas": "2",
-    "jurusan": "2",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "-",
-        "minuman": "2 x2 (Rp2 /pcs)"
-    },
-    "total_bayar": 4,
-    "uang_dibayar": 223,
-    "kembalian": 219
-},
-{
-    "waktu": "2025-10-16 07:48:48",
-    "nama_pembeli": "s",
-    "kelas": "s",
-    "jurusan": "s",
-    "kartu_pelajar": "2323",
-    "Metode": "Hutang",
-    "batas_waktu": "2025-10-23",
-    "pemesanan": {
-        "makanan": "4 x4 (Rp4 /pcs)",
-        "minuman": "4 x4 (Rp4 /pcs)"
-    },
-    "total_bayar": 32,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:49:23",
-    "nama_pembeli": "3",
-    "kelas": "3",
-    "jurusan": "3",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 18,
-    "uang_dibayar": 1212,
-    "kembalian": 1194
-},
-{
-    "waktu": "2025-10-16 07:49:44",
-    "nama_pembeli": "3",
-    "kelas": "3",
-    "jurusan": "3",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 18,
-    "uang_dibayar": 121,
-    "kembalian": 103
-},
-{
-    "waktu": "2025-10-16 07:49:51",
-    "nama_pembeli": "2",
-    "kelas": "2",
-    "jurusan": "2",
-    "kartu_pelajar": "323",
-    "Metode": "Hutang",
-    "batas_waktu": "2025-10-23",
-    "pemesanan": {
-        "makanan": "2 x2 (Rp2 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 13,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:50:29",
-    "nama_pembeli": "s",
-    "kelas": "s",
-    "jurusan": "s",
-    "kartu_pelajar": "2323",
-    "Metode": "Hutang",
-    "batas_waktu": "2025-10-23",
-    "pemesanan": {
-        "makanan": "4 x4 (Rp4 /pcs)",
-        "minuman": "4 x4 (Rp4 /pcs)"
-    },
-    "total_bayar": 32,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:50:46",
-    "nama_pembeli": "2",
-    "kelas": "2",
-    "jurusan": "2",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "1 x1 (Rp1 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 10,
-    "uang_dibayar": 121,
-    "kembalian": 111
-},
-{
-    "waktu": "2025-10-16 07:51:11",
-    "nama_pembeli": "d",
-    "kelas": "d",
-    "jurusan": "d",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": " x3 (Rp3 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 18,
-    "uang_dibayar": 12121,
-    "kembalian": 12103
-},
-{
-    "waktu": "2025-10-16 07:52:21",
-    "nama_pembeli": "& C:/Users/asus/AppData/Local/Programs/Python/Python313/python.exe d:/KantinProgram/kantin_Sekolah.py",
-    "kelas": "d",
-    "jurusan": "d",
-    "kartu_pelajar": "232",
-    "Metode": "Hutang",
-    "batas_waktu": "2025-10-23",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 18,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:52:42",
-    "nama_pembeli": "r",
-    "kelas": "r",
-    "jurusan": "r",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "4 x4 (Rp4 /pcs)",
-        "minuman": "4 x4 (Rp4 /pcs)"
-    },
-    "total_bayar": 32,
-    "uang_dibayar": 1312,
-    "kembalian": 1280
-},
-{
-    "waktu": "2025-10-16 07:52:56",
-    "nama_pembeli": "r",
-    "kelas": "r",
-    "jurusan": "r",
-    "kartu_pelajar": "212",
-    "Metode": "Hutang",
-    "batas_waktu": "2025-10-23",
-    "pemesanan": {
-        "makanan": "R x4 (Rp3 /pcs)",
-        "minuman": "-"
-    },
-    "total_bayar": 12,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:53:19",
-    "nama_pembeli": "s",
-    "kelas": "s",
-    "jurusan": "s",
-    "kartu_pelajar": "343",
-    "Metode": "Hutang",
-    "batas_waktu": "2025-10-23",
-    "pemesanan": {
-        "makanan": "D x5 (Rp5 /pcs)",
-        "minuman": "4 x4 (Rp44 /pcs)"
-    },
-    "total_bayar": 201,
-    "uang_dibayar": 0,
-    "kembalian": 0
-},
-{
-    "waktu": "2025-10-16 07:55:37",
-    "nama_pembeli": "d",
-    "kelas": "d",
-    "jurusan": "d",
-    "kartu_pelajar": "-",
-    "Metode": "Cash",
-    "pemesanan": {
-        "makanan": "3 x3 (Rp3 /pcs)",
-        "minuman": "3 x3 (Rp3 /pcs)"
-    },
-    "total_bayar": 18,
-    "uang_dibayar": 21,
-    "kembalian": 3
+    "kembalian": 96
 },

@@ -1,56 +1,62 @@
 import json
 from datetime import datetime, timedelta
-lanjut = 'y'
-while lanjut == 'y':
-        
-    def rupiah(uang):
+
+def rupiah(uang):
         hasil = f"{uang:,}".replace(',' , '.')
         return hasil
 
-    class Warna:
-        HIJAU = "\033[92m"
-        MERAH = "\033[91m"
-        KUNING = "\033[93m"
-        DEFAULT = "\033[0m"
+class Warna:
+    HIJAU = "\033[92m"
+    MERAH = "\033[91m"
+    KUNING = "\033[93m"
+    UNGU = "\033[95m"
+    DEFAULT = "\033[0m"
 
-    def uangKembali(uangMasuk, totbayar):
-        uang_tambahan = 0
-        kembalian = uangMasuk - totbayar
-        kembalian_tam = 0
-        uangTotal = uangMasuk
-        if kembalian > 0:
-            kembalian_tam = kembalian
-            print(Warna.HIJAU,"✅Pembayaran berhasil.",Warna.DEFAULT)
-            print(f"Kembalian anda adalah {rupiah(kembalian_tam)}")
-        elif kembalian == 0:
-            print(Warna.HIJAU,"✅Pembayaran berhasil.",Warna.DEFAULT)
-            print("Uang anda pas.")
+def uangKembali(uangMasuk, totbayar):
+    uang_tambahan = 0
+    kembalian = uangMasuk - totbayar
+    kembalian_tam = 0
+    uangTotal = uangMasuk
+    if kembalian > 0:
+        kembalian_tam = kembalian
+        print(Warna.HIJAU,"✅Pembayaran berhasil.",Warna.DEFAULT)
+        print(f"Kembalian anda adalah {rupiah(kembalian_tam)}")
+    elif kembalian == 0:
+        print(Warna.HIJAU,"✅Pembayaran berhasil.",Warna.DEFAULT)
+        print("Uang anda pas.")
+    else:
+        print(f"Uang anda kurang sebesar {rupiah(-kembalian)}")
+        while uang_tambahan + kembalian < 0:
+            while True:
+                n = input("Masukkan uang tambahan: ")
+                try:
+                    tambahan = int(n)
+                    break
+                except ValueError:
+                    print(Warna.MERAH,"Input tidak valid, mohon masukkan angka.",Warna.DEFAULT)
+            uang_tambahan += tambahan
+            kembalian_tam = uang_tambahan + kembalian
+            if kembalian_tam < 0:
+                print(f"Masih kurang {rupiah(-kembalian_tam)}")
+        uangTotal += uang_tambahan
+        print(Warna.HIJAU,"✅Pembayaran berhasil.",Warna.DEFAULT)
+        if kembalian_tam > 0:
+            print(f"Kembalian anda: {rupiah(kembalian_tam)}")
         else:
-            print(f"Uang anda kurang sebesar {rupiah(-kembalian)}")
-            while uang_tambahan + kembalian < 0:
-                while True:
-                    n = input("Masukkan uang tambahan: ")
-                    try:
-                        tambahan = int(n)
-                        break
-                    except ValueError:
-                        print(Warna.MERAH,"Input tidak valid, mohon masukkan angka.",Warna.DEFAULT)
-                uang_tambahan += tambahan
-                kembalian_tam = uang_tambahan + kembalian
-                if kembalian_tam < 0:
-                    print(f"Masih kurang {rupiah(-kembalian_tam)}")
-            uangTotal += uang_tambahan
-            print(Warna.HIJAU,"✅Pembayaran berhasil.",Warna.DEFAULT)
-            if kembalian_tam > 0:
-                print(f"Kembalian anda: {rupiah(kembalian_tam)}")
-            else:
-                print("Uang anda pas.")
-        return kembalian_tam, uangTotal
+            print("Uang anda pas.")
+    return kembalian_tam, uangTotal
+
+lanjut_prog = 'y'
+
+while lanjut_prog == 'y':
+        
+    
 
     # ---------------------------- INPUT DATA ----------------------------
 
-    print('---------- Data pembeli jajan kantin SMKN 3 Metro ----------')
-    print("------------------------------------------------------------")
+    print("---------------------------------------------------------")
+    print('------------ Welcome to kantin SMKN 3 Metro -------------')
+    print("---------------------------------------------------------")
 
     # Validasi nama
     while True:
@@ -60,7 +66,7 @@ while lanjut == 'y':
 
     # Validasi kelas
     while True:
-        kelas = input("Masukkan kelas anda : ").strip()
+        kelas = input("Masukkan kelas anda   : ").strip()
         if kelas: break
         print("Kelas tidak boleh kosong!")
 
@@ -74,7 +80,7 @@ while lanjut == 'y':
 
     # ---------------------------- MENU ----------------------------
 
-    print("------------- Data macam - macam Jajanan -------------")
+    print(Warna.UNGU,"------------- Data macam - macam Jajanan -------------")
     print("""
     ========= MENU MAKANAN =========
     1. Nasi Goreng       - Rp12.000
@@ -89,7 +95,7 @@ while lanjut == 'y':
     4. Air Mineral       - Rp2.500
 
     # Selain menu di atas, silakan lihat display makanan.
-    """)
+    """,Warna.DEFAULT)
 
     # ------------------------ INISIALISASI ------------------------
     nama_makanan = '-'
@@ -111,8 +117,6 @@ while lanjut == 'y':
         "soto": 13000
     }
 
-    ...
-
     if pesan == 'y':
         nama_makanan = input("\nMasukkan nama makanan : ").strip().lower()
         harga_makanan = 0
@@ -120,26 +124,45 @@ while lanjut == 'y':
         if nama_makanan in menu_makanan:
             harga_makanan = menu_makanan[nama_makanan]
             print("------------------------------------------------------------")
-            while True:
-                try:
-                    user_inputHarga = int(input("Masukkan harga: "))
-                    break
-                except ValueError:
-                    print(Warna.MERAH, "Masukkan angka yang valid!", Warna.DEFAULT)
 
-            if user_inputHarga != harga_makanan:
-                print(Warna.MERAH, "Wah mau nipu!!", Warna.DEFAULT)
+
+            while True:  
                 while True:
-                    lanjut = input("Nih kukasih kesempatan lagi, Tapi jangan nipu ya? (y/n): ").strip().lower()
-                    if lanjut in ['y', 'n']:
+                    try:
+                        user_inputHarga = int(input("Masukkan harga: "))
                         break
-                    print(Warna.MERAH, "Input harus 'y' atau 'n'!", Warna.DEFAULT)
-                continue  # Balik ke awal program
-            else:
-                print(f"Harga {nama_makanan.title()}: Rp{rupiah(harga_makanan)} {Warna.KUNING}(Harga sesuai){Warna.DEFAULT}")
-                print("------------------------------------------------------------\n")
+                    except ValueError:
+                        print(Warna.MERAH, "Masukkan angka yang valid!", Warna.DEFAULT)
+
+                if user_inputHarga < harga_makanan:
+                    print(Warna.MERAH, "Wah mau nipu!!", Warna.DEFAULT)
+                    while True:
+                        lanjut = input("Nih kukasih kesempatan lagi, Tapi jangan nipu ya? (y/n): ").strip().lower()
+                        if lanjut in ['y', 'n']:
+                            break
+                        print(Warna.MERAH, "Input harus 'y' atau 'n'!", Warna.DEFAULT)
+                    if lanjut == 'y':
+                        continue  
+                    else:
+                        exit()    
+                
+                if user_inputHarga > harga_makanan:
+                    print(Warna.KUNING, "Walaupun rejeki tapi saya jujur,harga anda terlalu tinggi", Warna.DEFAULT)
+                    while True:
+                        lanjut = input("Nih kukasih kesempatan lagi (y/n): ").strip().lower()
+                        if lanjut in ['y', 'n']:
+                            break
+                        print(Warna.MERAH, "Input harus 'y' atau 'n'!", Warna.DEFAULT)
+                    if lanjut == 'y':
+                        continue 
+                    else:
+                        exit()    
+                else:
+                    print(f"Harga {nama_makanan.title()}: Rp{rupiah(harga_makanan)} {Warna.KUNING}(Harga sesuai){Warna.DEFAULT}")
+                    print("------------------------------------------------------------")
+                    break
+
         else:
-            # Makanan custom / tidak ada di menu
             while True:
                 try:
                     harga_makanan = int(input("Masukkan harga makanan: "))
@@ -150,9 +173,6 @@ while lanjut == 'y':
                 except ValueError:
                     print(Warna.MERAH, "Masukkan angka yang valid!", Warna.DEFAULT)
 
-        # lanjut input jumlah seperti biasa...
-
-
         while True:
             try:
                 jml_makanan = int(input("Masukkan jumlah makanan : "))
@@ -161,7 +181,7 @@ while lanjut == 'y':
                 else:
                     print(Warna.MERAH, "Jumlah harus lebih dari 0.", Warna.DEFAULT)
             except ValueError:
-                print(Warna.MERAH, "Masukkan angka yang valid!", Warna.DEFAULT)
+                print(Warna.MERAH,"Masukkan angka yang valid!", Warna.DEFAULT)
 
         bayar_makan = harga_makanan * jml_makanan
         nama_makanan = f"{nama_makanan.title()} x{jml_makanan} (Rp{rupiah(harga_makanan)} /pcs)"
@@ -193,26 +213,45 @@ while lanjut == 'y':
         if nama_minuman in menu_minuman:
             harga_minuman = menu_minuman[nama_minuman]
             print("------------------------------------------------------------")
-            while True:
-                try:
-                    user_inputHarga = int(input("Masukkan harga: "))
-                    break
-                except ValueError:
-                    print(Warna.MERAH, "Masukkan angka yang valid!", Warna.DEFAULT)
 
-            if user_inputHarga != harga_minuman:
-                print(Warna.MERAH, "Wah mau nipu!!", Warna.DEFAULT)
+            while True: 
                 while True:
-                    lanjut = input("Nih kukasih kesempatan lagi, Tapi jangan nipu ya? (y/n): ").strip().lower()
-                    if lanjut in ['y', 'n']:
+                    try:
+                        user_inputHarga = int(input("Masukkan harga: "))
                         break
-                    print(Warna.MERAH, "Input harus 'y' atau 'n'!", Warna.DEFAULT)
-                continue
-            else:
-                print(f"Harga {nama_minuman.title()}: Rp{rupiah(harga_minuman)} {Warna.KUNING}(Harga sesuai){Warna.DEFAULT}")
-                print("------------------------------------------------------------\n")
+                    except ValueError:
+                        print(Warna.MERAH, "Masukkan angka yang valid!", Warna.DEFAULT)
+
+                if user_inputHarga < harga_minuman:
+                    print(Warna.MERAH, "Wah mau nipu!!", Warna.DEFAULT)
+                    while True:
+                        lanjut = input("Nih kukasih kesempatan lagi, Tapi jangan nipu ya? (y/n): ").strip().lower()
+                        if lanjut in ['y', 'n']:
+                            break
+                        print(Warna.MERAH, "Input harus 'y' atau 'n'!", Warna.DEFAULT)
+                    if lanjut == 'y':
+                        continue 
+                    else:
+                        exit()    
+
+                if user_inputHarga > harga_minuman:
+                    print(Warna.KUNING, "Walaupun rejeki tapi saya jujur,harga anda terlalu tinggi", Warna.DEFAULT)
+                    while True:
+                        lanjut = input("Nih kukasih kesempatan lagi (y/n): ").strip().lower()
+                        if lanjut in ['y', 'n']:
+                            break
+                        print(Warna.MERAH, "Input harus 'y' atau 'n'!", Warna.DEFAULT)
+                    if lanjut == 'y':
+                        continue 
+                    else:
+                        exit()    
+
+                else:
+                    print(f"Harga {nama_minuman.title()}: Rp{rupiah(harga_minuman)} {Warna.KUNING}(Harga sesuai){Warna.DEFAULT}")
+                    print("------------------------------------------------------------")
+                    break  
+
         else:
-            # Minuman custom
             while True:
                 try:
                     harga_minuman = int(input("Masukkan harga minuman: "))
@@ -222,9 +261,6 @@ while lanjut == 'y':
                         print(Warna.MERAH, "Harga harus lebih dari 0.", Warna.DEFAULT)
                 except ValueError:
                     print(Warna.MERAH, "Masukkan angka yang valid!", Warna.DEFAULT)
-
-        # lanjut input jumlah seperti biasa...
-
 
         while True:
             try:
@@ -263,6 +299,7 @@ while lanjut == 'y':
     ========= Metode Pembayaran =========
     1. Cash            
     2. Hutang
+    3. Transfer(Belum tersedia)        
     """)
             metode_pembayaran = input("Pilih metode pembayaran (1/2): ").strip()
             if metode_pembayaran == "1":
@@ -275,7 +312,7 @@ while lanjut == 'y':
                 print(Warna.KUNING,"\nAtau kelasmu diparani.\n",Warna.DEFAULT)
                 while True:
                     try:
-                        setuju = input("setuju atau ga (y/n): ").lower()
+                        setuju = input("setuju atau ga (y/n): ").strip().lower()
                         if setuju in ['y','n']:
                             break
                         else:
@@ -288,7 +325,7 @@ while lanjut == 'y':
                     continue
                 break
             else:
-                print(Warna.MERAH,"❌ Pilihan tidak valid. Silakan pilih 1 atau 2.\n",Warna.DEFAULT)
+                print(Warna.MERAH," Pilihan tidak valid. Silakan pilih 1 atau 2.\n",Warna.DEFAULT)
         
         if metode != "Hutang":     
             print(f"Uang yang harus dibayar: {Warna.KUNING}{rupiah(totbaya)}{Warna.DEFAULT}")
@@ -358,7 +395,7 @@ while lanjut == 'y':
         print(f"  Minuman : {data['pemesanan']['minuman'] if data['pemesanan']['minuman'] != '-' else 'Tidak ada'}")
         print("-"*30)
         print(f"Total Bayar   : Rp{rupiah(data['total_bayar'])}")
-        print(f"Uang Diterima : Rp{rupiah(data['uang_dibayar'])}")
+        print(f"Uang Dibayar : Rp{rupiah(data['uang_dibayar'])}")
         print(f"Kembalian     : Rp{rupiah(data['kembalian'])}")
         print("="*30)
         print("Terima Kasih, Silahkan kembali lagi")
@@ -376,4 +413,8 @@ while lanjut == 'y':
     except Exception as e:
         print("❌ Gagal menyimpan data:", e)
 
-    lanjut = input("order lagi (y/n): ").lower()
+    while True:
+        lanjut_prog = input("Order lagi? (y/n): ").strip().lower()
+        if lanjut_prog in ['y', 'n']:
+            break
+        print("Input harus 'y' atau 'n'.")
